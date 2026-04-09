@@ -1,1 +1,1 @@
-ClawCode
+ClawCode —— Aesthetic design | Development | Independent evolution | Collaboration
