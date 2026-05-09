@@ -11,8 +11,8 @@
 <p align="center">
   <a href="https://github.com/deepelementlab/clawcode/releases">
    <img
-     src="https://img.shields.io/static/v1?style=flat&label=release&labelColor=6A737D&color=fe7d37&message=v0.1.2"
-     alt="Release v0.1.2"
+     src="https://img.shields.io/static/v1?style=flat&label=release&labelColor=6A737D&color=fe7d37&message=v0.1.3"
+     alt="Release v0.1.3"
    />
   </a>
   <a href="#license"><img src="https://img.shields.io/badge/license-GPL%20OR%20Apache%202.0-blue.svg" alt="License: GPL-3.0" /></a>
@@ -22,10 +22,10 @@
   </a>
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <a href="README.md">English</a> |
   <a href="README.zh.md">简体中文</a> 
-</p>
+</p> -->
 
 <p align="center">
   <a href="#philosophy">Philosophy</a> •
@@ -39,7 +39,7 @@
 
 ClawCode is a Claude Code‑inspired implementation in Python and Rust, focused on agents and experience‑based evolution. It is also an open‑source coding‑agent CLI for Anthropic, OpenAI, Gemini, DeepSeek, GLM, Kimi, Ollama, Codex, GitHub Models, and 200+ models via OpenAI‑compatible APIs.
 
-<img width="2549" height="930" alt="ClawCode screenshot" src="https://github.com/user-attachments/assets/14042063-5545-40c4-a1d8-141f8ea6c765" />
+<img width="2549" height="630" alt="ClawCode screenshot" src="https://github.com/user-attachments/assets/14042063-5545-40c4-a1d8-141f8ea6c765" />
 
 ## Portfolio
 [`MonsterLand`](https://github.com/deepelementlab/MonsterLand): Creative games and tooling apps built with clawcode.
@@ -436,7 +436,7 @@ With `/clawteam`, the system can orchestrate roles and execution:
 Short aliases (e.g. `qa`, `sre`, `product-manager`) map to the `clawteam-*` roles above—see `docs/CLAWTEAM_SLASH_GUIDE.md`.
 **Why it matters:** Moves from “one model, one thread” to **multi-role collaborative problem solving**.
 
-<img width="2549" height="1728" alt="Screenshot - 2026-04-01 13 00 35" src="https://github.com/user-attachments/assets/d8115e02-fcdc-4781-8d42-41d0732200d0" />
+<img width="2549" height="1028" alt="Screenshot - 2026-04-01 13 00 35" src="https://github.com/user-attachments/assets/d8115e02-fcdc-4781-8d42-41d0732200d0" />
 
 ### 3) `clawteam` deeploop: convergent closed-loop iteration
 
@@ -444,7 +444,7 @@ Simulates the real‑world iterative development process of a project team, enab
 
 `/clawteam --deep_loop` runs multiple converging rounds—not “one pass and done.”
 
-<img width="1938" height="380" alt="Screenshot - 2026-03-30 18 39 08" src="https://github.com/user-attachments/assets/656adcf5-0cb0-457b-b990-c09a54837920" />
+<img width="1638" height="200" alt="Screenshot - 2026-03-30 18 39 08" src="https://github.com/user-attachments/assets/656adcf5-0cb0-457b-b990-c09a54837920" />
 
 - Structured contract per round (goals, handoffs, gaps, …)
 - Parse `DEEP_LOOP_WRITEBACK_JSON` and write back automatically when configured
@@ -456,7 +456,7 @@ Simulates the real‑world iterative development process of a project team, enab
 
 ClawCode treats **experience** as a first-class artifact—not only conclusions, but **portable structure**:
 
-<img width="2730" height="1535" alt="ECAP技术示例" src="https://github.com/user-attachments/assets/480acf50-946f-44a1-8a06-d3254f0834f9" />
+<img width="2430" height="635" alt="ECAP技术示例" src="https://github.com/user-attachments/assets/480acf50-946f-44a1-8a06-d3254f0834f9" />
 
 - **Experience:** An experience function representing the gap between a goal and its outcome. It is a learnable function extracted from the process of resolving the goal–outcome gap, using that gap as the driver for improvement. The dimensional experience objects include: model_experience, agent_experience, skill_experience, and team_experience.
 - **ECAP** A personal/task-level experience capsule representing an evolvable triplet knowledge structure: (Instinct, Experience, Skill).
